@@ -1,0 +1,11 @@
+{
+  "name": "terminal-coach",
+  "private": true,
+  "description": "Learn your Mac's Terminal by doing: why-first lessons, a practice terminal in the browser, shortcut drills and a cheat sheet.",
+  "scripts": {
+    "test": "node tests/run-tests.js && node tests/ui-test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
